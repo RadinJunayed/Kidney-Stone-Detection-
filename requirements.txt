@@ -1,0 +1,20 @@
+# Core libraries used across the notebooks.
+# Install a PyTorch build compatible with your CUDA/runtime separately when needed.
+numpy
+pandas
+Pillow
+opencv-python
+matplotlib
+seaborn
+scikit-learn
+PyYAML
+tqdm
+torch
+torchvision
+torchaudio
+ultralytics
+timm
+albumentations
+ensemble-boxes
+lime
+grad-cam

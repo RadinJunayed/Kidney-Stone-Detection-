@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Training outputs and checkpoints
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+
+# Dataset files
+data/
+datasets/
